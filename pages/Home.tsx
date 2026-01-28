@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Button } from '../components/UI';
 import { Send, Sparkles, TrendingUp, Wallet, Gift } from 'lucide-react';
 import { ChatMessage } from '../types';
-import { GoogleGenerativeAI } from '@google/genai';
+import { GoogleGenerativeAI } from '@google/generative-ai';
 
 interface HomeProps {
   onNavigateToDeals: () => void;
