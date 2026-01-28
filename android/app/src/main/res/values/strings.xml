@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Savyo</string>
+    <string name="title_activity_main">Savyo</string>
+    <string name="package_name">com.savyo.app</string>
+    <string name="custom_url_scheme">com.savyo.app</string>
+</resources>
