@@ -1,0 +1,7 @@
+{
+  "name": "Savyo App",
+  "description": "The ultimate cashback and spending management mobile application. Convert affiliate links, manage your wallet, redeem vouchers, and get AI support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
